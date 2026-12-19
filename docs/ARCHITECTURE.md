@@ -45,7 +45,7 @@ actions and a delay.
 | `src/app.h` | Globals (`g_cfg`, `g_inst`, `g_host`) and prototypes for the Win32 modules; icon IDs. | Header |
 | `src/app.rc`, `src/app.manifest` | Icons, version info, manifest. | Resources |
 | `installer/HotCorners.iss` | The Inno Setup 6 script for `HotCorners-Setup-<version>.exe` (see [Installer](#installer)). | Build only |
-| `LICENSE` | MIT license; shown by the Setup and installed as `LICENSE.txt`. | No |
+| `LICENSE` | MIT License with the Commons Clause (no selling); shown by the Setup and installed as `LICENSE.txt`. | No |
 
 ## One tick, step by step
 
@@ -344,7 +344,7 @@ on really enables it again.
   `wizard-55/110/165.png`, the app icon for the Setup's header. `build.ps1 app` runs it before `windres`; a
   drawing error fails the build.
 - `src/app.rc`: manifest as resource 1, icons 1 (`IDI_APP`), 2 (`IDI_TRAY_LIGHT`), 3 (`IDI_TRAY_DARK`), version
-  info 1.3.0 (ProductName and FileDescription "Hot Corners", CompanyName "Hot Corners for Windows", MIT
+  info 1.3.0 (ProductName and FileDescription "Hot Corners", CompanyName "Hot Corners for Windows", license
   copyright line), matching [CHANGELOG.md](../CHANGELOG.md) and the `assemblyIdentity` version 1.3.0.0 in
   `app.manifest`. The Setup reads its version from this resource.
 - `src/app.manifest`: Common Controls 6, `requestedExecutionLevel asInvoker` (no admin), Windows 10/11

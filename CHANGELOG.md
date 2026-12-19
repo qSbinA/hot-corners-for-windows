@@ -19,14 +19,14 @@ First public release, with a Setup.exe installer.
   `%USERPROFILE%\Apps\Corners`, adds a Start menu shortcut "Hot Corners", offers "Start Hot Corners when I
   sign in to Windows" (on a fresh install only, so an upgrade keeps your choice), adds an entry with an
   uninstaller to Settings > Apps > Installed apps, keeps `corners.ini` on upgrade and removes it on
-  uninstall. Needs Windows 11 22H2 or later, x64. Shows the MIT license page. Silent install with
+  uninstall. Needs Windows 11 22H2 or later, x64. Shows the license page. Silent install with
   `/VERYSILENT` (also `/DIR=` and `/TASKS=`; the scripts and docs assume the default folder).
 - `Corners.exe --quit` closes a running copy cleanly (tray icon removed), waiting up to 5 s. The
   installer and the scripts use it.
 - Keyboard use of the settings panel: Tab / Shift+Tab and the arrow keys move between the corners, the
   delay, the switch and X, with a blue focus ring; the arrows change the delay when it has focus; Enter or
   Space opens a corner's menu or flips the switch; Esc closes.
-- `LICENSE` (MIT). Full version info in the exe: ProductName "Hot Corners", CompanyName
+- `LICENSE`: MIT with the Commons Clause (free to use, change and share; not for sale). Full version info in the exe: ProductName "Hot Corners", CompanyName
   "Hot Corners for Windows", version 1.3.0.
 - `setup-toolchain.ps1`: installs the LLVM-MinGW compiler with winget.
 - `uninstall.ps1`: removes Hot Corners and its Startup shortcut (supports `-WhatIf`).

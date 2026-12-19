@@ -53,4 +53,5 @@ code fits together, and [Changing features](docs/CHANGING-FEATURES.md) shows whe
 - [ ] Docs and `CHANGELOG.md` are updated if behavior changed.
 - [ ] The change is small and focused on one thing.
 
-By contributing, you agree that your work is released under the [MIT License](LICENSE).
+By contributing, you agree that your work is released under the same terms as the project: the MIT
+License with the Commons Clause condition (free to use and change, not for sale). See [LICENSE](LICENSE).

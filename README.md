@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/qSbinA/hot-corners-for-windows/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/qSbinA/hot-corners-for-windows?label=version"></a>
   <img alt="Windows 11" src="https://img.shields.io/badge/Windows-11-0A84FF">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-34C759"></a>
+  <a href="LICENSE"><img alt="Free to use, not for sale" src="https://img.shields.io/badge/license-free%20to%20use%2C%20not%20for%20sale-34C759"></a>
 </p>
 
 <p align="center">
@@ -184,4 +184,12 @@ change, read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## License
 
-MIT, copyright (c) 2026 qSbinA. See [LICENSE](LICENSE).
+Copyright (c) 2026 qSbinA. Hot Corners is free:
+
+- **You may** use it at home or at work, share it, change it and customise it, and publish your own
+  changed versions, all for free.
+- **You may not** sell it, or sell a product or service whose value comes mainly from it (including
+  paid hosting or support for it). This applies to changed versions too.
+- Keep the copyright and license notice with any copy you share.
+
+The exact terms are the MIT License with the Commons Clause condition. See [LICENSE](LICENSE).

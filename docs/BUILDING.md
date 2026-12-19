@@ -266,7 +266,7 @@ the end.
 - Installs for the current user only: no administrator prompt, nothing outside the user's profile
   (`PrivilegesRequired=lowest`).
 - Installs `Corners.exe` and `LICENSE.txt` to `%USERPROFILE%\Apps\Corners` (no folder page; only the
-  `/DIR=` command-line switch can change it). Shows the MIT license page.
+  `/DIR=` command-line switch can change it). Shows the license page.
 - Adds a Start menu shortcut **Hot Corners**.
 - Offers **Start Hot Corners when I sign in to Windows** (ticked by default), on a fresh install only. It creates
   the same `Startup\Corners.lnk` that the app's own switch uses, so the two stay in step. On an upgrade the
