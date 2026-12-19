@@ -1,0 +1,54 @@
+name: Bug report
+description: Something does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please check [Troubleshooting](https://github.com/qSbinA/hot-corners-for-windows/blob/main/docs/TROUBLESHOOTING.md) first.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Settings > System > About (for example "Windows 11 Home 24H2, build 26100").
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Hot Corners version
+      description: Settings > Apps > Installed apps, or the Setup file name (for example 1.3.0).
+    validations:
+      required: true
+  - type: input
+    id: scaling
+    attributes:
+      label: Display scaling
+      description: Settings > System > Display > Scale (for example 150%). Mention it if you use more than one screen.
+  - type: input
+    id: corner
+    attributes:
+      label: Corner and action
+      description: Which corner, and which action is set on it (for example "top-left, All Windows").
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Add a screenshot if it helps.
+    validations:
+      required: true

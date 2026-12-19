@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest a new action or an improvement.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Hot Corners aims to stay small and light, so tell us what you want to do and why.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: The task or problem, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How you picture it working. Which corner or action would it affect?
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Settings > System > About.
+  - type: input
+    id: app-version
+    attributes:
+      label: Hot Corners version
+      description: Settings > Apps > Installed apps, or the Setup file name.
+  - type: input
+    id: scaling
+    attributes:
+      label: Display scaling
+      description: Settings > System > Display > Scale. Only needed if your idea is about how things look.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else

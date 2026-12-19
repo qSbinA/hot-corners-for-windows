@@ -1,0 +1,30 @@
+#include <winres.h>
+1 RT_MANIFEST "app.manifest"
+1 ICON "../build/app.ico"
+2 ICON "../build/tray_light.ico"
+3 ICON "../build/tray_dark.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,3,0,0
+PRODUCTVERSION 1,3,0,0
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Hot Corners for Windows"
+      VALUE "FileDescription", "Hot Corners"
+      VALUE "ProductName", "Hot Corners"
+      VALUE "FileVersion", "1.3.0"
+      VALUE "ProductVersion", "1.3.0"
+      VALUE "InternalName", "Corners"
+      VALUE "LegalCopyright", "Copyright (c) 2026 qSbinA. MIT License."
+      VALUE "OriginalFilename", "Corners.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

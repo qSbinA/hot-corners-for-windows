@@ -1,0 +1,9 @@
+# Text files are stored with LF in git and checked out with LF ...
+* text=auto eol=lf
+# ... except files Windows tools expect with CRLF.
+*.ps1 text eol=crlf
+*.rc text eol=crlf
+*.manifest text eol=crlf
+# Binary files: never touch line endings.
+*.ico binary
+*.png binary
